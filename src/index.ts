@@ -44,6 +44,8 @@ app.get('/jobs', async (req: Request, res: Response) => {
             'https://jobsgo.vn/viec-lam-backend-tai-ho-chi-minh.html?sort=created',
         ),
         itViet.crawl('https://itviec.com/it-jobs/javascript'),
+        itViet.crawl('https://itviec.com/it-jobs/.net-core'),
+        itViet.crawl('https://itviec.com/it-jobs/asp.net'),
         itViet.crawl('https://itviec.com/it-jobs/nextjs'),
         itViet.crawl('https://itviec.com/it-jobs/nestjs'),
         itViet.crawl('https://itviec.com/it-jobs/nodejs'),
